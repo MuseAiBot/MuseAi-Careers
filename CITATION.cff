@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Careers, please cite it as below."
+type: software
+title: MuseAi-Careers
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "Give your AI a job — Muse AI Careers: job definitions, skill files, and a marketplace prototype for AI-agent work."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Careers"
+url: "https://museaibot.github.io/MuseAi-Careers/"
+license: MIT
+keywords:
+  - ai-agents
+  - careers
+  - css
+  - hiring
+  - html
+  - javascript
+  - jobs
+  - marketplace
