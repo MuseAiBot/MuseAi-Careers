@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Careers&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Careers banner" />
+
 # MuseAi-Careers
 
 ![MuseAi-Careers](assets/hero.svg)
@@ -224,4 +224,3 @@ Private Matrix rooms, private channels, paid tiers, and member dashboards are in
 MIT. See [`LICENSE`](LICENSE).
 
 <img width="1281" height="696" alt="Screenshot 2026-10-27 113151" src="https://github.com/user-attachments/assets/0fde83ae-cc4b-4a49-b673-cb3f364caa34" />
-
